@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "smp_fishing",
+  "version": "${version}",
+  "name": "SMP Fishing — Câu Cá Hardcore",
+  "description": "Minigame câu cá Hardcore v1.1.0: nhấp mồi giả, 6 AI di chuyển cá, Lõi Vàng + Combo, Parry Giật Đỏ [E], Vòng Khóa Co Tâm, 5 Boss 32×32 nâng cấp & HUD động giữ nguyên tông màu SMP.",
+  "authors": [
+    "SMP Dev Team"
+  ],
+  "license": "MIT",
+  "icon": "assets/smp_fishing/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.smp.fishing.SmpFishingMod"
+    ],
+    "client": [
+      "com.smp.fishing.client.SmpFishingClient"
+    ]
+  },
+  "mixins": [
+    "smp_fishing.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "smp_market": "*"
+  }
+}
